@@ -21,3 +21,5 @@ npm run stamp            # after any change, so installed copies update
 - `tools/art.sh`: redraws the icon and lock-screen artwork.
 
 Favourites and recent stations stay on the device. The stations belong to their broadcasters, and the app only links to their public streams. Fonts: Onest and Manrope, under the SIL Open Font License (see `fonts/`).
+
+**Publishing:** the site is served from the `gh-pages` branch. After committing: `git push origin main main:gh-pages`
