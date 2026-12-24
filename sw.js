@@ -1,5 +1,5 @@
 // Written by tools/stamp.mjs. Run `npm run stamp` after changing the app; do not edit by hand.
-const CACHE = 'genre-radio-3fff0bef43b4';
+const CACHE = 'genre-radio-da47c75ae075';
 const FILES = [
   "./",
   "app.css",
@@ -28,7 +28,17 @@ const FILES = [
   "art/rock.png",
   "art/russian-rock.png",
   "art/techno.png",
-  "art/trip-hop.png"
+  "art/trip-hop.png",
+  "dancers/1-still.webp",
+  "dancers/1.webp",
+  "dancers/2-still.webp",
+  "dancers/2.webp",
+  "dancers/3-still.webp",
+  "dancers/3.webp",
+  "dancers/4-still.webp",
+  "dancers/4.webp",
+  "dancers/5-still.webp",
+  "dancers/5.webp"
 ];
 
 self.addEventListener('install', (e) => e.waitUntil(

@@ -17,7 +17,7 @@ npm run stamp            # after any change, so installed copies update
 - `js/player.js`: playing, skipping off-air stations, "Change every song", sleep timer.
 - `js/icy.js`: reads the current song from the stream where the station allows it.
 - `js/app.js`, `app.css`: screens and animations. Everything is still when Reduce Motion is on.
-- `js/dancers.js`: five original dancers, drawn in code.
+- `js/dancers.js`, `dancers/`: the dance animations. They are by other artists, so do not reuse them from here.
 - `tools/art.sh`: redraws the icon and lock-screen artwork.
 
 Favourites and recent stations stay on the device. The stations belong to their broadcasters, and the app only links to their public streams. Fonts: Onest and Manrope, under the SIL Open Font License (see `fonts/`).

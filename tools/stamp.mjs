@@ -4,9 +4,9 @@ import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 const root = new URL('../', import.meta.url), read = (f) => readFileSync(new URL(f, root));
 const text = (b) => Buffer.from(b.toString('latin1').replaceAll('\r\n', '\n'), 'latin1'); // same stamp on Windows and elsewhere
 export function build() {
-  const files = ['index.html', 'app.css', 'manifest.webmanifest', ...['js', 'fonts', 'icons', 'art'].flatMap((d) => readdirSync(new URL(d + '/', root)).sort().map((f) => `${d}/${f}`))].filter((f) => !f.endsWith('.txt'));
+  const files = ['index.html', 'app.css', 'manifest.webmanifest', ...['js', 'fonts', 'icons', 'art', 'dancers'].flatMap((d) => readdirSync(new URL(d + '/', root)).sort().map((f) => `${d}/${f}`))].filter((f) => !f.endsWith('.txt'));
   const hash = createHash('sha256');
-  for (const f of files) hash.update(f).update(/\.(png|woff2)$/.test(f) ? read(f) : text(read(f)));
+  for (const f of files) hash.update(f).update(/\.(png|webp|woff2)$/.test(f) ? read(f) : text(read(f)));
   return `// Written by tools/stamp.mjs. Run \`npm run stamp\` after changing the app; do not edit by hand.
 const CACHE = 'genre-radio-${hash.digest('hex').slice(0, 12)}';
 const FILES = ${JSON.stringify(['./', ...files.slice(1)], null, 2)};
