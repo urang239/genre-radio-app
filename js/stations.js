@@ -12,7 +12,11 @@ const LIST = [
       s('russkij-rok', 'Русский Рок', 'Russia', 'https://rmg.hostingradio.ru/russkijrok96.aacp', 'icy', 8192),
       s('gus-rok', 'Гусь Рок', 'Russia', 'https://stream.radiogoose.ru/listen/rock/play', null),
       s('chaif', '101.ru Чайф', 'Russia', 'https://srv01.gpmradio.ru:8443/stream/pro/aac/64/106', null),
-      s('iskatel', 'Радио Искатель', 'Russia', 'https://iskatel.hostingradio.ru:8015/iskatel-128.mp3')
+      s('iskatel', 'Радио Искатель', 'Russia', 'https://iskatel.hostingradio.ru:8015/iskatel-128.mp3'),
+      s('nashe-2', 'Наше 2.0', 'Russia', 'https://nashe1.hostingradio.ru/nashe20-128.mp3'),
+      s('nashe-classic', 'Наше Классик рок', 'Russia', 'https://nashe1.hostingradio.ru/nasheclassic.mp3'),
+      s('nashe-songs', 'Наше Щас спою', 'Russia', 'https://nashe1.hostingradio.ru/nashesongs.mp3'),
+      s('avtoradio-rok', 'Авторадио Русский рок', 'Russia', 'https://srv01.gpmradio.ru:8443/stream/pro/aac/64/42', null)
     ] },
   { id: 'classical', name: 'Classical', ghost: 'CLASSICAL', sub: 'Orchestra, piano, opera', c: ['#2C2718', '#5F5431', '#8F8050', '#F0E3B6', '#94804A'],
     icon: 'M3 5h18v14H3z M9 5v14 M15 5v14 M7.5 5v7h3V5 M13.5 5v7h3V5',
@@ -75,7 +79,16 @@ const LIST = [
       s('radio-paradise-rock', 'Radio Paradise Rock', 'United States', 'https://stream.radioparadise.com/rock-128'),
       s('static', 'Static', 'United States', 'https://r.bgp.rodeo/listen/static/radio.mp3'),
       s('rock-fm', 'Rock FM', 'Russia', 'https://nashe1.hostingradio.ru/rock-128.mp3'),
-      s('rock-fm-romania', 'Rock FM Romania', 'Romania', 'https://live.rockfm.ro/rockfm.aacp', 'icy', 16384)
+      s('rock-fm-romania', 'Rock FM Romania', 'Romania', 'https://live.rockfm.ro/rockfm.aacp', 'icy', 16384),
+      s('kexp', 'KEXP Seattle', 'United States', 'https://kexp.streamguys1.com/kexp160.aac', null),
+      s('the-current', 'The Current', 'United States', 'https://current.stream.publicradio.org/current.mp3', null),
+      s('radio-ultra', 'Radio Ultra', 'Russia', 'https://nashe1.hostingradio.ru/ultra-128.mp3'),
+      s('bob-classic-rock', 'Radio BOB Classic Rock', 'Germany', 'https://streams.radiobob.de/bob-classicrock/mp3-192/streams.radiobob.de/', null),
+      s('psychedelicized', 'Psychedelicized', 'United States', 'https://stream.psychedelicized.com/listen/psychedelicized/radio.mp3'),
+      s('krautrock-world', 'Krautrock-World', 'Germany', 'https://krautrockworld.stream.laut.fm/krautrockworld'),
+      s('totalrock', 'TotalRock', 'United Kingdom', 'https://s3.citrus3.com:8056/stream', null),
+      s('radio-maximum', 'Radio Maximum', 'Russia', 'https://maximum.hostingradio.ru/maximum96.aacp'),
+      s('record-rock', 'Record Rock', 'Russia', 'https://radiorecord.hostingradio.ru/rock96.aacp')
     ] },
   { id: 'jazz', name: 'Jazz', ghost: 'JAZZ', sub: 'Classics to late night', c: ['#3B2306', '#7F4E0C', '#B8741A', '#FFD08C', '#D67D0C'],
     icon: 'M9 17.5V5.5l11-2v12 M9 17.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z M20 15.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z',

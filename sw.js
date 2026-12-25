@@ -1,5 +1,5 @@
 // Written by tools/stamp.mjs. Run `npm run stamp` after changing the app; do not edit by hand.
-const CACHE = 'genre-radio-da47c75ae075';
+const CACHE = 'genre-radio-1a3ea5d7a714';
 const FILES = [
   "./",
   "app.css",
