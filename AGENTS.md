@@ -50,6 +50,10 @@ Behaviour in `Player` that is easy to break:
 - `GENRES[].stations` entries have no `genre` property. Use `byId(id)` to get the full station.
 - A new genre also needs `art/<id>.png` (from `tools/art.sh`) and an update to the genre count in `test/player.test.js`.
 
+## Product decisions
+
+Before adding a feature or genre, read `docs/superpowers/specs/2026-12-24-genre-radio-design.md`. It records what was chosen, what was left out on purpose, and why. Where it disagrees with the code, the code is current.
+
 ## Assets
 
 The animations in `dancers/` are by other artists. Do not reuse them elsewhere.
