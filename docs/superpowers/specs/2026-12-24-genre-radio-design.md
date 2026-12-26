@@ -6,7 +6,7 @@ Screens: https://claude.ai/artifact/AshkUHVe5hNm4mXfFnzsun
 ## What it is
 A web app, installed from Safari to the iPhone Home Screen, that plays internet radio sorted by genre. Music should keep playing with the phone locked.
 
-## Decided by Lev
+## Decisions
 - Installable on iPhone and looks like a real app.
 - Streams sorted by genre.
 - Radio streams instead of YouTube, because YouTube stops when its video is not visible.
@@ -26,7 +26,7 @@ A web app, installed from Safari to the iPhone Home Screen, that plays internet 
 - **Genre:** its stations, each with a heart, and a mini player at the bottom.
 - **Now playing:** a random dancer while live (never the same one twice in a row), a still picture if Reduce Motion is on, the genre icon when stopped or off air; save, previous, play/stop, next, sleep timer (15, 30 or 60 minutes).
 - **Favourites and Recent:** stored on the phone, no account.
-- **Change every song:** never the same station twice in a row. Where a station does not report song changes, switch after about 4 minutes (open question for Lev: or use only stations that report songs).
+- **Change every song:** never the same station twice in a row. Where a station does not report song changes, switch after about 4 minutes (open question: or use only stations that report songs).
 - **Song title:** shown only for stations that publish it in a form a web app can read; otherwise the line is hidden.
 - **Lock screen:** station name, genre artwork and controls. iOS draws this, so its look cannot be changed.
 - **Station off air:** say so, then try the next station in the genre.
@@ -57,7 +57,7 @@ Matches `js/stations.js`, which is the source of truth. Every station below deli
 - **Jazz:** TSF Jazz, Radio Swiss Jazz, FIP Jazz, Jazz24
 
 ## Risks, in the order to test them
-1. Locked-screen playback in an installed web app, including changing station while locked, both by hand and automatically between songs. Test on Lev's iPhone with a bare page before building the rest.
+1. Locked-screen playback in an installed web app, including changing station while locked, both by hand and automatically between songs. Test on a real iPhone with a bare page before building the rest.
 2. Stations going offline or being blocked in some countries.
 3. Station terms: check each one before sharing the app publicly.
 
